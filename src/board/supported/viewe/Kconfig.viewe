@@ -3,6 +3,16 @@ config BOARD_VIEWE_SMARTRING
     help
         https://github.com/VIEWESMART/SMARTRING/tree/main/information
 
+config BOARD_VIEWE_SMARTRING_PLUS_A
+    bool "SMARTRING-PLUS-A"
+    help
+        https://viewedisplay.com/product/smart-ring-plus-esp32-ai-chatbot-1-8-inch-smart-touch-display/
+
+config BOARD_VIEWE_SMARTRING_PLUS_B
+    bool "SMARTRING-PLUS-B"
+    help
+        https://viewedisplay.com/product/smart-ring-plus-esp32-ai-chatbot-1-8-inch-smart-touch-display/
+
 config BOARD_VIEWE_UEDX24240013_MD50E
     bool "UEDX24240013-MD50E"
     help
@@ -51,6 +61,11 @@ config BOARD_VIEWE_UEDX32480035E_WB_A
     help
         https://github.com/VIEWESMART/Product-Specification-and-Schematic/blob/main/ESP32/3.5inch/320480/UEDX32480035E-WB-A%20SPEC.pdf
 
+config BOARD_VIEWE_UEED32480035E_WB_A
+    bool "UEED32480035E-WB-A"
+    help
+        https://github.com/VIEWESMART/UEED32480035ESP32-3.5inch-320_480-Transflective-Display
+
 config BOARD_VIEWE_UEDX48270043E_WB_A
     bool "UEDX48270043E-WB-A"
     help
@@ -85,3 +100,13 @@ config BOARD_VIEWE_UEDX80480070E_WB_A
     bool "UEDX80480070E-WB-A"
     help
         https://viewedisplay.com/product/esp32-7-inch-800x480-rgb-ips-tft-display-touch-screen-arduino-lvgl-uart/
+
+config BOARD_VIEWE_ESP32_P4_PI
+    bool "ESP32-P4-Pi"
+    help
+        https://viewedisplay.com/product/esp32-p4-pi-dev-board-wifi6/
+
+config BOARD_VIEWE_UEP4S070H1024V600C_WBA
+    bool "UEP4S070H1024V600C-WBA"
+    help
+        https://viewedisplay.com/product/7-inch-1024x600-esp32-p4-wifi6-touch-smart-hmi-uart-display/

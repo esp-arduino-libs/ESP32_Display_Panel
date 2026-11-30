@@ -103,6 +103,8 @@
         + defined(BOARD_WAVESHARE_ESP32_P4_NANO) \
         /* Viewe */ \
         + defined(BOARD_VIEWE_SMARTRING) \
+        + defined(BOARD_VIEWE_SMARTRING_PLUS_A) \
+        + defined(BOARD_VIEWE_SMARTRING_PLUS_B) \
         + defined(BOARD_VIEWE_UEDX24240013_MD50E) \
         + defined(BOARD_VIEWE_UEDX46460015_MD50ET) \
         + defined(BOARD_VIEWE_UEDX48480021_MD80E) \
@@ -113,6 +115,7 @@
         + defined(BOARD_VIEWE_UEDX24320028E_WB_A) \
         + defined(BOARD_VIEWE_UEDX24320035E_WB_A) \
         + defined(BOARD_VIEWE_UEDX32480035E_WB_A) \
+        + defined(BOARD_VIEWE_UEED32480035E_WB_A) \
         + defined(BOARD_VIEWE_UEDX48270043E_WB_A) \
         + defined(BOARD_VIEWE_UEDX48480040E_WB_A) \
         + defined(BOARD_VIEWE_UEDX80480043E_WB_A) \
@@ -120,6 +123,8 @@
         + defined(BOARD_VIEWE_UEDX80480050E_WB_A_2) \
         + defined(BOARD_VIEWE_UEDX80480050E_AC_A) \
         + defined(BOARD_VIEWE_UEDX80480070E_WB_A) \
+        + defined(BOARD_VIEWE_ESP32_P4_PI) \
+        + defined(BOARD_VIEWE_UEP4S070H1024V600C_WBA) \
         /* Wireless-Tag */ \
         + defined(BOARD_WIRELESSTAG_WTP4C5MP07S) \
         > 1
@@ -193,6 +198,10 @@
     /* Viewe */
     #elif defined(BOARD_VIEWE_SMARTRING)
         #include "viewe/BOARD_VIEWE_SMARTRING.h"
+    #elif defined(BOARD_VIEWE_SMARTRING_PLUS_A)
+        #include "viewe/BOARD_VIEWE_SMARTRING_PLUS_A.h"
+    #elif defined(BOARD_VIEWE_SMARTRING_PLUS_B)
+        #include "viewe/BOARD_VIEWE_SMARTRING_PLUS_B.h"
     #elif defined(BOARD_VIEWE_UEDX24240013_MD50E)
         #include "viewe/BOARD_VIEWE_UEDX24240013_MD50E.h"
     #elif defined(BOARD_VIEWE_UEDX46460015_MD50ET)
@@ -213,6 +222,8 @@
         #include "viewe/BOARD_VIEWE_UEDX24320035E_WB_A.h"
     #elif defined(BOARD_VIEWE_UEDX32480035E_WB_A)
         #include "viewe/BOARD_VIEWE_UEDX32480035E_WB_A.h"
+    #elif defined(BOARD_VIEWE_UEED32480035E_WB_A)
+        #include "viewe/BOARD_VIEWE_UEED32480035E_WB_A.h"
     #elif defined(BOARD_VIEWE_UEDX48270043E_WB_A)
         #include "viewe/BOARD_VIEWE_UEDX48270043E_WB_A.h"
     #elif defined(BOARD_VIEWE_UEDX48480040E_WB_A)
@@ -227,6 +238,10 @@
         #include "viewe/BOARD_VIEWE_UEDX80480050E_AC_A.h"
     #elif defined(BOARD_VIEWE_UEDX80480070E_WB_A)
         #include "viewe/BOARD_VIEWE_UEDX80480070E_WB_A.h"
+    #elif defined(BOARD_VIEWE_ESP32_P4_PI)
+        #include "viewe/BOARD_VIEWE_ESP32_P4_PI.h"
+    #elif defined(BOARD_VIEWE_UEP4S070H1024V600C_WBA)
+        #include "viewe/BOARD_VIEWE_UEP4S070H1024V600C_WBA.h"
     /* Wireless-Tag */
     #elif defined(BOARD_WIRELESSTAG_WTP4C5MP07S)
         #include "wirelesstag/BOARD_WIRELESSTAG_WTP4C5MP07S.h"
