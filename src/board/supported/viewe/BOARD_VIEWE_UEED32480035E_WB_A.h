@@ -6,7 +6,7 @@
 /**
  * @file   BOARD_VIEWE_UEED32480035E_WB_A.h
  * @brief  Configuration file for VIEWE UEED32480035E-WB-A
- * @author Viewe@VIEWESMART
+ * @author VIEWE@VIEWESMART
  * @link   https://github.com/VIEWESMART/UEED32480035ESP32-3.5inch-320_480-Transflective-Display
  */
 
@@ -20,7 +20,7 @@
 /**
  * @brief Board name
  */
-#define ESP_PANEL_BOARD_NAME                "Viewe:UEED32480035E-WB-A"
+#define ESP_PANEL_BOARD_NAME                "VIEWE:UEED32480035E-WB-A"
 
 /**
  * @brief Panel resolution configuration in pixels

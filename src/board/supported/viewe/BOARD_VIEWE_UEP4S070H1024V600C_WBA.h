@@ -6,7 +6,7 @@
 /**
  * @file   BOARD_VIEWE_UEP4S070H1024V600C_WBA.h
  * @brief  Configuration file for VIEWE UEP4S070H1024V600C-WBA board
- * @author VIEWE@Ayang
+ * @author VIEWE@VIEWESMART
  * @link   https://viewedisplay.com/product/7-inch-1024x600-esp32-p4-wifi6-touch-smart-hmi-uart-display/
  */
 
@@ -106,7 +106,7 @@
         {0x30, (uint8_t []){0x01}, 1, 0},\
         {0x04, (uint8_t []){0x0C}, 1, 0},\
         {0x05, (uint8_t []){0x08}, 1, 0},\
-        {0x0B, (uint8_t []){0x11}, 1, 0},\ 
+        {0x0B, (uint8_t []){0x11}, 1, 0},\
         {0x20, (uint8_t []){0x04}, 1, 0},\
         {0x1F, (uint8_t []){0x00}, 1, 0},\
         {0x23, (uint8_t []){0x38}, 1, 0},\
@@ -322,7 +322,7 @@
  * @param[in] p Pointer to the board object
  * @return true on success, false on failure
  */
- #define ESP_PANEL_BOARD_PRE_BEGIN_FUNCTION(p) \
+#define ESP_PANEL_BOARD_PRE_BEGIN_FUNCTION(p) \
  {  \
      constexpr gpio_num_t PWR_1_8V_EN = static_cast<gpio_num_t>(4); \
      constexpr gpio_num_t PWR_3_3V_EN = static_cast<gpio_num_t>(5); \

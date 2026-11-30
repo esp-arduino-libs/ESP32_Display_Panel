@@ -6,7 +6,7 @@
 /**
  * @file   BOARD_VIEWE_SMARTRING_PLUS_A.h
  * @brief  Configuration file for Viewe SmartRing-Plus
- * @author Viewe@VIEWESMART
+ * @author VIEWE@VIEWESMART
  * @link   https://viewedisplay.com/product/smart-ring-plus-esp32-ai-chatbot-1-8-inch-smart-touch-display/
  */
 
@@ -20,7 +20,7 @@
 /**
  * @brief Board name
  */
-#define ESP_PANEL_BOARD_NAME                "Viewe:SMARTRING-PLUS-A"
+#define ESP_PANEL_BOARD_NAME                "VIEWE:SMARTRING-PLUS-A"
 
 /**
  * @brief Panel resolution configuration in pixels
