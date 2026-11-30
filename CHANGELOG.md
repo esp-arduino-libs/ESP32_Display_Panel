@@ -1,5 +1,12 @@
 # ChangeLog
 
+## Unreleased
+
+### Enhancements:
+
+* feat(board): add VIEWE boards SMARTRING-PLUS-A, SMARTRING-PLUS-B, UEED32480035E-WB-A, ESP32-P4-Pi, and UEP4S070H1024V600C-WBA
+* fix(board): update VIEWE ESP32-P4-Pi and UEED32480035E-WB-A official links; correct ESP32-P4-Pi JD9165 pins/timing/backlight to match VIEWESMART/ESP32-P4-Pi BSP
+
 ## v2.0.0
 
 ### Breaking changes
