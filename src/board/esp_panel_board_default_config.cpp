@@ -320,20 +320,22 @@ const BoardConfig ESP_PANEL_BOARD_DEFAULT_CONFIG = {
     .io_expander = BoardConfig::IO_ExpanderConfig{
         .name = TO_STR(ESP_PANEL_BOARD_EXPANDER_CHIP),
         .config = {
+            .host_id = ESP_PANEL_BOARD_EXPANDER_I2C_HOST_ID,
     #if !ESP_PANEL_BOARD_EXPANDER_SKIP_INIT_HOST
             // Host
-            .host_id = ESP_PANEL_BOARD_EXPANDER_I2C_HOST_ID,
             .host = IO_Expander::HostPartialConfig{
                 .sda_io_num = ESP_PANEL_BOARD_EXPANDER_I2C_IO_SDA,
                 .scl_io_num = ESP_PANEL_BOARD_EXPANDER_I2C_IO_SCL,
-                .sda_pullup_en = ESP_PANEL_BOARD_EXPANDER_I2C_SDA_PULLUP,
-                .scl_pullup_en = ESP_PANEL_BOARD_EXPANDER_I2C_SCL_PULLUP,
-                .clk_speed = ESP_PANEL_BOARD_EXPANDER_I2C_CLK_HZ,
+                .enable_internal_pullup = ESP_PANEL_BOARD_EXPANDER_I2C_SDA_PULLUP &&
+                                          ESP_PANEL_BOARD_EXPANDER_I2C_SCL_PULLUP,
             },
     #endif // ESP_PANEL_BOARD_EXPANDER_SKIP_INIT_HOST
             // Device
-            .device = {
+            .device = IO_Expander::DevicePartialConfig{
                 .address = ESP_PANEL_BOARD_EXPANDER_I2C_ADDRESS,
+    #ifdef ESP_PANEL_BOARD_EXPANDER_I2C_CLK_HZ
+                .freq_hz = ESP_PANEL_BOARD_EXPANDER_I2C_CLK_HZ,
+    #endif
             },
         },
     },

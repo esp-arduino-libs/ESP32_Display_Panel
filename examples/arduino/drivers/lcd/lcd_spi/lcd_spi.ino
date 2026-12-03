@@ -14,7 +14,8 @@ using namespace esp_panel::drivers;
 /**
  * Currently, the library supports the following SPI LCDs:
  *      - AXS15231B
- *      - GC9A01, GC9B71
+ *      - CO5300
+ *      - GC9107, GC9A01, GC9B71, GC9D01
  *      - ILI9341
  *      - NV3022B
  *      - SH8601
@@ -67,6 +68,7 @@ const esp_panel_lcd_vendor_init_cmd_t lcd_init_cmd[] = {
 #define EXAMPLE_LCD_SPI_IO_SDA      (6)
 #define EXAMPLE_LCD_SPI_IO_SDO      (-1)
 #define EXAMPLE_LCD_RST_IO          (48)    // Set to -1 if not used
+#define EXAMPLE_LCD_RST_LEVEL       (1)
 #define EXAMPLE_LCD_BL_IO           (47)    // Set to -1 if not used
 #define EXAMPLE_LCD_BL_ON_LEVEL     (1)
 #define EXAMPLE_LCD_BL_OFF_LEVEL    (!EXAMPLE_LCD_BL_ON_LEVEL)
